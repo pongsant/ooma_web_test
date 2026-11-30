@@ -74,7 +74,7 @@ const series={
   "dry": {
     "name": "MANEKO DAILY COLLECTION",
     "th": "อาหารเม็ด · ซีรีส์ตัวอย่าง",
-    "en": "Dry food · concept series",
+    "en": "Dry cat food",
     "introTh": "พื้นที่สำหรับจัดกลุ่มอาหารเม็ดตามสูตรและช่วงวัย เพื่อให้เลือกดูรายละเอียดของแต่ละผลิตภัณฑ์ได้ง่าย",
     "introEn": "A dry food series organised by recipe and life stage, making each product easy to explore."
   }
