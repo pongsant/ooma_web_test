@@ -2,6 +2,9 @@
 """Copy the current MANEKO static site into this repo's GitHub Pages root."""
 from pathlib import Path
 import json
+import hashlib
+import re
+from urllib.parse import urlsplit
 import shutil
 
 ROOT = Path(__file__).resolve().parent
@@ -26,7 +29,18 @@ def prepare():
     for source in files:
         target = ROOT / source.relative_to(SOURCE)
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source, target)
+        if source.suffix == '.html':
+            def version_asset(match):
+                asset_path = match.group(2)
+                asset = source.parent / asset_path
+                if urlsplit(asset_path).scheme or not asset.is_file():
+                    return match.group(0)
+                digest = hashlib.sha256(asset.read_bytes()).hexdigest()[:12]
+                return match.group(1) + asset_path + '?v=' + digest + match.group(3)
+            html = re.sub(r'((?:href|src)=")([^"?#]+\.(?:css|js))(?:\?[^">]*)?(")', version_asset, source.read_text())
+            target.write_text(html)
+        else:
+            shutil.copy2(source, target)
     (ROOT / '.nojekyll').touch()
     MANIFEST.write_text(json.dumps({'source': 'maneko-demo/dist', 'files': sorted(current)}, indent=2) + '\n')
     print('Prepared {} website files for GitHub Pages at main / (root).'.format(len(files)))

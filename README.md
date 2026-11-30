@@ -30,3 +30,5 @@ Then review, commit and push the changed root files with GitHub Desktop. The exp
     python3 -m http.server 4173
 
 Open http://localhost:4173/. The contact form is a local-only demo and does not send messages.
+
+The exporter adds a content hash to local CSS/JavaScript URLs (for example `pages.css?v=...`). When an asset changes, its URL changes too, so browsers fetch the current file after GitHub Pages deploys. A local edit still requires Commit and Push to update GitHub Pages; a successful deployment only serves the files in the pushed commit.
