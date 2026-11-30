@@ -1,0 +1,30 @@
+{
+  "source": "maneko-demo/dist",
+  "files": [
+    "about.html",
+    "app.js",
+    "assets/cat.png",
+    "assets/maneko-dry-food-bag.png",
+    "assets/maneko-dry-food-coral.png",
+    "assets/maneko-dry-food-green.png",
+    "assets/maneko-dry-food-peach.png",
+    "assets/seal.png",
+    "assets/wordmark.png",
+    "cat-dry-food.html",
+    "cat-food.html",
+    "catalog-data.js",
+    "catalog-ui.js",
+    "catalog.css",
+    "catalog.js",
+    "contact.html",
+    "contact.js",
+    "index.html",
+    "pages.css",
+    "product-dry-kitten.html",
+    "product-dry-salmon.html",
+    "product-dry-tuna.html",
+    "product.js",
+    "style.css",
+    "where-to-buy.html"
+  ]
+}

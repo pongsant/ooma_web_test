@@ -1,0 +1,6 @@
+# Local Sites working repository (has its own Git history).
+/maneko-demo/
+
+# Deployment archives are not website source.
+/maneko-demo*-release.tar.gz
+.DS_Store
