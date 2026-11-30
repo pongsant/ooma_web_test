@@ -99,10 +99,10 @@ const products=[
     "en": "Adult recipe · tuna",
     "type": "kibble",
     "age": "adult",
-    "colour": "green",
+    "colour": "blue",
     "flavour": "ADULT TUNA",
     "tone": 1,
-    "image": "assets/maneko-dry-food-green.png"
+    "image": "assets/maneko-dry-food-tuna.png"
   },
   {
     "id": "dry-salmon",
